@@ -7,7 +7,7 @@ song: "Ring My Bell -- Anita Ward [4792D85DD9152701]"
 ---
 Zoe's skeleton is rebuilt, and she has a new face for the new bones. 
 
-[![A comparison of two research instrument interfaces resembling audio components, the older 2.1 version above, the newer 2.3 version below.](/weblog/assets/zoe-compare-480.jpg)](/weblog/assets/zoe-compare-1600.jpg)
+[![A comparison of two research instrument interfaces resembling audio components, the older 2.1 version above, the newer 2.3 version below.](/weblog/assets/zoe-compare-480.png)](/weblog/assets/zoe-compare-1600.png)
 
 Since I've rebuilt her skeleton for legibility on download---the .zip will be divided into folders for scripts, CSS, HTML, and binaries, with annotated functions in the code---the next step is the HTML carrier for the downloaded .zip instruments. The HTML carrier includes a single copy of the shared dataset from which all instruments derive their calculations and a transport layer for sync, so the instruments can talk to each other. It will also limit the frame rates and per-step calls for the animations, and decide which unit's sounds play first.
 
