@@ -22,3 +22,10 @@ Beyond the data, I hope music lovers may have noted the historical design progre
 The instruments present possibilities beyond the alignments and pleasures of the historical visual metaphor. Simply writing up the work in prose would not adequately convey the instruments' findings. Zoe's animations reflect and make visible the *patterns* associated with the constraints of machine writing.
 
 Extended from [Cohle's Pinwheel](/weblog/assets/cycle-figure.svg) and [Robinson's Zoetrope](/weblog/2026/10/29/dataset-playback-agent-memory-part-2.html), *the patterns in the movement are the argument*. Zoe and her sibling digital tools permit readings of those patterns in ways that I think have been previously unavailable to dead-tree scholarship.
+
+
+**Addendum:** The new load tray feels kinda over-the-top with all the shiny brass.
+
+[![A file loader resembling 1970s hi-fi equipment with radius-polished brass knobs for selectors and perforated brass panels.](/weblog/assets/zoe-new-load-480.png)](/weblog/assets/zoe-new-load-1600.png)
+
+Readers who know their CSS will recognize what I've done with the flexible sizing elements. Excessive or not, I think it's pretty.
