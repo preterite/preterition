@@ -32,8 +32,10 @@
 </head>
 <body class="weblog">
   <div class="page-wrapper">
-    <a href="#main" class="skip-link">Skip to main content</a>
-    <a href="#weblog-nav" class="skip-link">Skip to weblog navigation</a>
+    <div class="skip-links">
+      <a href="#main" class="skip-link">Skip to content</a>
+      <a href="#weblog-nav" class="skip-link">Skip to <span class="skip-long">weblog navigation</span><span class="skip-short">blog nav</span></a>
+    </div>
 
     {% include header.html title="Preterition" home="/weblog/" tagline=true %}
 

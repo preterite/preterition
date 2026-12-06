@@ -6,14 +6,16 @@
 # layout needs the scripts and must refuse the chrome they used to be
 # bundled with.
 #
-# Three things the layout owes the source, none of which index.md can author
+# Two things the layout owes the source, none of which index.md can author
 # for itself, a page source not asserting its own chrome:
 #   .stage        the z-index:1 wrapper lifting content above the moire
 #                 ground that body::before and body::after paint.
 #   body.landing  the scope for that ground. Unscoped body rules would paint
 #                 the moire under every page on the site.
-#   the skip link the source's nav carries id="wall"; page.html's #main does
-#                 not exist here, and the site's class is .skip-link.
+#
+# No skip link: the page has no header to pass, and
+# a link to the wall would pass only the search control, which a landing
+# page wants reached.
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -44,8 +46,6 @@
   </style></noscript>
 </head>
 <body class="landing">
-  <a class="skip-link" href="#wall">Skip to the index</a>
-
   <div class="stage">
     {{ content }}
   </div>{%- comment -%} closes .stage, opened above in this same file {%- endcomment %}

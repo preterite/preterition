@@ -2462,29 +2462,98 @@ a.comment-author:focus-visible {
   word-wrap: normal !important;
 }
 
-.skip-link {
-  position: absolute;
-  top: -100px;
-  left: -100px;
-  clip: rect(1px, 1px, 1px, 1px);
-  height: 1px;
-  width: 1px;      
-  overflow: hidden;
-  background: var(--color-accent-bright);
-  color: var(--color-bg-dark);
-  padding: 8px;
-  text-decoration: none;
-  z-index: 100; 
+/* ===== SKIP LINKS =====
+   For keyboard users only: the bar shows while one of its links has focus
+   and never at rest. It spans the main column and the
+   sidebar to their content edges and sits over the header's top padding,
+   above the header, so nothing covers it and nothing moves. One link fills
+   it; the weblog's two split it in halves, in tab order. The focused link
+   is selected, ready to follow: acid green on charcoal grey, an Emerald
+   hairline at half. The other stands unselected: white at 80% on black at
+   20%. Every state names its own colour, so the site's a:hover never
+   reaches it -- that rule once turned this text the green of its own box. */
+.skip-links {
+  position: fixed;
+  top: 1rem;
+  left: 0;
+  right: 0;
+  z-index: 200; /* above the header's 100 */
+  max-width: calc(var(--max-width) + var(--sidebar-width) + var(--gutter));
+  margin: 0 auto;
+  padding: 0 var(--content-inset);
+  box-sizing: border-box;
+  display: flex;
+  gap: var(--content-inset);
 }
 
-.skip-link:focus {
-  /* When focused - fully visible */
-  top: 0;
-  left: 0;
-  clip: auto;      /* Remove clipping */
-  height: auto;    /* Restore size */
-  width: auto;
-  overflow: visible;
+/* Hidden at rest and still focusable: clipped, never display: none. */
+.skip-links:not(:focus-within) {
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-links .skip-link {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 40px;
+  box-sizing: border-box;
+  display: block; /* one line box, not flex: flex would split the words
+                    from the span ending them and drop the space between */
+  line-height: 38px; /* the 40 less two 1 px borders, so the line is centred */
+  text-align: right;
+  padding: 0 0.75rem;
+  border: 1px solid transparent;
+  background: rgb(0 0 0 / 0.2);
+  color: rgb(255 255 255 / 0.8);
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  font-kerning: normal;
+  text-transform: lowercase;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.skip-links .skip-link:hover {
+  color: rgb(255 255 255 / 0.8);
+}
+
+.skip-links .skip-link:focus,
+.skip-links .skip-link:focus:hover {
+  background: rgb(51 51 51 / 0.25);
+  color: var(--color-accent-bright);
+  border-color: color-mix(in srgb, var(--color-accent-grey-green) 50%, transparent);
+  outline: none; /* the selected dress is the focus indicator */
+}
+
+/* Narrow screens: both halves stay, the type at 13 px and the weblog's
+   second link shortened to "skip to blog nav", so each fits half a 375 px
+   phone. The link carries both endings and the width
+   shows one, so its spoken name is always what is on screen. */
+.skip-links .skip-short { display: none; }
+
+@media (max-width: 767px) {
+  /* On phones the header scrolls with the page, so the bar stacks above it
+     rather than over it: out of the flow at rest, so nothing moves for a
+     reader who never presses Tab, and in the flow on focus, where it takes
+     a row of its own and the whole header stands below it. Its fills stay
+     translucent over the page's ground. */
+  .skip-links {
+    position: absolute;
+    top: 0;
+    padding: 0 var(--gutter-mobile);
+    gap: var(--gutter-mobile);
+  }
+  .skip-links:focus-within {
+    position: relative;
+    width: 100%; /* in the flow it would shrink to its links */
+    padding-top: var(--gutter-mobile);
+  }
+  .skip-links .skip-link { font-size: 13px; }
+  .skip-links .skip-long { display: none; }
+  .skip-links .skip-short { display: inline; }
 }
 
 /* ===== PRINT STYLES ===== */
