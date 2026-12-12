@@ -5,7 +5,7 @@ date: 2026-12-11 19:32:02 -0800
 categories: [Friday Fun]
 song: "Shprayz Ikh Mir -- The Klezmatics [43332B3710AC3EDB]"
 ---
-### Core
+#### Core
 
 - **Players:** 6--12
 - **Time:** 45--90 minutes
@@ -13,12 +13,12 @@ song: "Shprayz Ikh Mir -- The Klezmatics [43332B3710AC3EDB]"
 
 Pick the best obscure tracks. The top tracks become the party's shuffled playlist.
 
-### Setup
+#### Setup
 
 - A. **Draw the grid.** Make a 2×2 grid on the board: **Rare vs. Known** across the top, **Groove vs. Meh** down the side.
 - B. **Choose the host.** The host plays the songs, watches the clock, and logs the votes. Hosts may play.
 
-### Rounds
+#### Rounds
 
 - C. **Send tracks.** Players give the host a song link with start time (for example, `1:23`) prior to the start of each round.
 - D. **Play tracks.** Play one track per player per round, shuffled in blind order. Play must stop at the time cap.
@@ -26,17 +26,17 @@ Pick the best obscure tracks. The top tracks become the party's shuffled playlis
 
 | **Round** | **Scored?** | **Time cap** | **Goal** | 
 | ---- | ---- | ---- | ----  |
-| **1. Base** | No | 60 seconds | Place tracks on the grid and read the room. | 
-| **2. Measure** | Yes | 90 seconds | Lock in first points,  using Round 1 as a guide. | 
-| **3. Score** | Yes | 120 seconds | Get the highest total. | 
+| **1. Hook** | No | 60 seconds | Place tracks on the grid and read the room. | 
+| **2. Bridge** | Yes | 90 seconds | Lock in first points,  using Round 1 as a guide. | 
+| **3. Measure** | Yes | 120 seconds | Get the highest total. | 
 
-### Rules
+#### Rules
 
 - **30-second hook:** The song's hook or beat needs to land in the first 30 seconds. At `0:30`, the host may call **beat check**: if it hasn't kicked in, the room votes to either drop 1 point from **Does it groove?** or pull the plug early (0 points for the track).
 - **Hard cutoff:** The host stops the track when the time cap hits.
 - **Vote on fingers:** When playback stops, all players give their scores: hold up two fingers, one, or none.
 
-### Scoring
+#### Scoring
 
 **Is it rare?**
 
@@ -54,15 +54,15 @@ Pick the best obscure tracks. The top tracks become the party's shuffled playlis
 
 A track that gets `0` on a criterion gets `0` for the criterion's score. If a beat check drops 1 groove point, subtract 1 from the track's final groove score before multiplying, to a minimum of `0`.
 
-### Winning
+#### Winning
 
 - **Winner:** Highest combined total across Rounds 2 and 3 wins. Break ties with votes on final 45-second sudden-death tracks.
 
-### Playlist
+#### Playlist
 
 - **Party soundtrack:** Chose a cutoff for top tracks by total score from Rounds 2 and 3. Put the resulting list on shuffle.
 
-### Versions
+#### Versions
 
 - **Variants:** Hosts may declare a form ("cover songs") or theme ("Halloween") or limit ("no Cher, ever"). Before play, host and players should agree whether and when to conceal or reveal who proposed which track.
 - **Precedent:** Derived from "Rock Trivia" by Jason Higgins, around 1986.
