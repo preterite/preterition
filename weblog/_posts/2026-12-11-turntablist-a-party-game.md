@@ -52,15 +52,15 @@ Pick the best obscure tracks. The top tracks become the party's shuffled playlis
 
 *Multiply* the two criteria for each voter's score (`Rare × Groove`). Multiplying the two criteria yields a score for the track of 0, 1, 2, or 4.  Add all voters' scores for that track's total.
 
-A track that gets `0` on a criterion gets `0` for the criterion's score. If a beat check drops 1 groove point, subtract 1 from the track's final groove score before multiplying, to a minimum of `0`.
+A track that gets `0` on either criterion gets `0` for the score: penalize wedding anthems and college radio equally. If a beat check drops 1 groove point, subtract 1 from the track's final groove score before multiplying, to a minimum of `0`.
 
-#### &num;Winning
+#### Winning
 
 - **Winner:** Highest combined total across Rounds 2 and 3 wins. Sudden-death votes on final 45-second tracks break ties.
 
 #### Playlist
 
-- **Party soundtrack:** Chose a cutoff for top tracks by total score from Rounds 2 and 3. Put the resulting list on shuffle.
+- **Soundtrack:** After the game concludes, choose a cutoff for top tracks by total score from Rounds 2 and 3. Put the speakers in the windows, roll up the rug, and set the resulting list to shuffle. The rest is out of your hands.
 
 #### Versions
 
