@@ -9,13 +9,25 @@ song: "Shprayz Ikh Mir -- The Klezmatics [43332B3710AC3EDB]"
 
 - **Players:** 6--12
 - **Time:** 45--90 minutes
-- **Gear:** laptop, speakers, poster board, marker
+- **Gear:** laptop, speakers, display board, marker
 
 Pick the best obscure tracks. The top tracks become the party's shuffled playlist.
 
 #### Setup
 
-- **Draw the grid.** Make a 2×2 grid on the board: **Rare vs. Known** across the top, **Groove vs. Meh** down the side.
+- **Draw the grid.** Make a 2×2 grid on the board so everyone can see: known and rare across the top, meh and groove down the side.
+
+```
+          KNOWN        RARE
+                   │
+   MEH             │
+                   │
+          ─────────┼─────────
+                   │
+ GROOVE            │
+                   │
+```
+
 - **Choose the host.** The host plays the songs, watches the clock, and logs the votes. Hosts may play.
 
 #### Rounds
@@ -34,7 +46,7 @@ Pick the best obscure tracks. The top tracks become the party's shuffled playlis
 
 - **30-second hook:** The song's hook or beat needs to land in the first 30 seconds. At `0:30`, the host may call **beat check**: if it hasn't kicked in, the room votes to either drop 1 point from **Does it groove?** or pull the plug early (0 points for the track).
 - **Hard cutoff:** The host stops the track when the time cap hits.
-- **Vote on fingers:** When playback stops, all players give their scores: hold up two fingers, one, or none.
+- **Vote on fingers:** When playback stops, all players hold up their scores at the same time: right hand for rare and left for groove; two fingers, one, or none.
 
 #### Scoring
 
@@ -46,9 +58,9 @@ Pick the best obscure tracks. The top tracks become the party's shuffled playlis
 
 **Does it groove?**
 
-- `0` -- rock steady
-- `1` -- hips don't lie
-- `2` -- the roof is on fire
+- `0` -- steady rock
+- `1` -- bent bounce
+- `2` -- slippery swing
 
 *Multiply* the two criteria for each voter's score (`Rare × Groove`). Multiplying the two criteria yields a score for the track of 0, 1, 2, or 4.  Add all voters' scores for that track's total.
 
