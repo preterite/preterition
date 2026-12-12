@@ -15,18 +15,18 @@ Pick the best obscure tracks. The top tracks become the party's shuffled playlis
 
 #### Setup
 
-- A. **Draw the grid.** Make a 2×2 grid on the board: **Rare vs. Known** across the top, **Groove vs. Meh** down the side.
-- B. **Choose the host.** The host plays the songs, watches the clock, and logs the votes. Hosts may play.
+- **Draw the grid.** Make a 2×2 grid on the board: **Rare vs. Known** across the top, **Groove vs. Meh** down the side.
+- **Choose the host.** The host plays the songs, watches the clock, and logs the votes. Hosts may play.
 
 #### Rounds
 
-- C. **Send tracks.** Players give the host a song link with start time (for example, `1:23`) prior to the start of each round.
-- D. **Play tracks.** Play one track per player per round, shuffled in blind order. Play must stop at the time cap.
-- E. **Score tracks.** Scores are decided, totaled, and shared immediately after each track.
+- **Send tracks.** Players give the host a song link with start time (for example, `1:23`) prior to the start of each round.
+- **Play tracks.** Play one track per player per round, shuffled in blind order. Play must stop at the time cap.
+- **Score tracks.** Scores are decided, totaled, and shared immediately after each track.
 
 | **Round** | **Scored?** | **Time cap** | **Goal** | 
 | ---- | ---- | ---- | ----  |
-| **1. Hook** | No | 60 seconds | Place tracks on the grid and read the room. | 
+| **1. Hook** | No | 45 seconds | Place tracks on the grid and read the room. | 
 | **2. Bridge** | Yes | 90 seconds | Lock in first points,  using Round 1 as a guide. | 
 | **3. Measure** | Yes | 120 seconds | Get the highest total. | 
 
@@ -54,9 +54,9 @@ Pick the best obscure tracks. The top tracks become the party's shuffled playlis
 
 A track that gets `0` on a criterion gets `0` for the criterion's score. If a beat check drops 1 groove point, subtract 1 from the track's final groove score before multiplying, to a minimum of `0`.
 
-#### Winning
+#### &num;Winning
 
-- **Winner:** Highest combined total across Rounds 2 and 3 wins. Break ties with votes on final 45-second sudden-death tracks.
+- **Winner:** Highest combined total across Rounds 2 and 3 wins. Sudden-death votes on final 45-second tracks break ties.
 
 #### Playlist
 
