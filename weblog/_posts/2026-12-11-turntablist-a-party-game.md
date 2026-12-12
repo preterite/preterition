@@ -58,11 +58,11 @@ A track that gets `0` on either criterion gets `0` for the score: penalize weddi
 
 - **Winner:** Highest combined total across Rounds 2 and 3 wins. Sudden-death votes on final 45-second tracks break ties.
 
-#### Playlist
-
-- **Soundtrack:** After the game concludes, choose a cutoff for top tracks by total score from Rounds 2 and 3. Put the speakers in the windows, roll up the rug, and set the resulting list to shuffle. The rest is out of your hands.
-
 #### Versions
 
-- **Variants:** Hosts may declare a form ("cover songs") or theme ("Halloween") or limit ("no Cher, ever"). Before play, host and players should agree whether and when to conceal or reveal who proposed which track.
+- **Variant play:** Hosts may declare a form ("cover songs") or theme ("Halloween") or limit ("no Cher, ever"). Before play, host and players should agree whether and when to conceal or reveal who proposed which track.
 - **Precedent:** Derived from "Rock Trivia" by Jason Higgins, around 1986.
+
+#### Playlist
+
+- **Soundtrack:** After gameplay concludes, choose a cutoff for top tracks by total score from Rounds 2 and 3. Put the speakers in the windows, roll up the rug, and set the resulting list to shuffle. The rest is out of your hands.
