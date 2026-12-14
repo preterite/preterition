@@ -11,7 +11,7 @@ Writing teachers already knew what machines have now shown: articulating one sen
 
 When a system can repeatedly wrap probabilistically plausible post-hoc justifications around opaque deterministic processes, the principle that coherent prose offers reliable evidence of transparently legible intent is no longer consistently true. I figure that scares the shit out of some writing teachers. While the circumstance highlights uncomfortable implicit distinctions between student writing and academic writing, I'd resist moving toward the defensive stance.
 
-Forster, and Freire as well, *contra* Knapp and Michaels, implied there's no pre-constructed Meaning sealed in the vaults of intent, waiting to be transcribed into language as meaning's carrier. One response to machine writing may be to treat probabilistic language as a rhetorical surface and investigate where deterministic structures govern outcomes measured against unreliable assumptions of accessible authorial intent.
+Forster, and Freire as well, *contra* Knapp and Michaels, implied there's no pre-constructed Meaning sealed in the vaults of intent, waiting to be transcribed into language as its carrier. Research on machine writing can treat probabilistic language as a rhetorical surface and investigate where deterministic structures govern outcomes measured against unreliable assumptions of accessible authorial intent.
 
 Forster's aphorism that previously seemed to celebrate the irreducibility of human writing now presents the page as externalized context buffer. A citational commitment in paragraph one forces a rhetorical move in paragraph two, and by the final line, a writer looks back at the accumulated constraints and calls the result "what I think."
 
