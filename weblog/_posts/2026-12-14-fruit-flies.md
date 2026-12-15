@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "fruit flies"
+title: "Fruit Flies"
 date: 2026-12-14 16:09:16 -0800
 categories: [Technology]
 song: "Bug Powder Dust -- Bomb the Bass (feat. Justin Warfield) [AAF27E2A3E4FDEAA]"
